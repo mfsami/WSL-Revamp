@@ -2,16 +2,16 @@ import React, { useMemo } from "react";
 import Navbar from "../components/HomeComps/Navbar";
 import Footer from "../components/HomeComps/Footer";
 
-import SohaibLogo from "../assets/images/logos/SOHAIB.jpg"; // Dembele
+import SohaibLogo from "../assets/images/logos/SOHAIB.jpg"; // Saddam
 import ZakLogo from "../assets/images/logos/ZAKLOGO.png"; // Dabeast
 import AdnanLogo from "../assets/images/logos/ADNAN.jpg"; // Valverde
 import ColeLogo from "../assets/images/logos/cole.jpg"; // Cole World
-import PedriLogo from "../assets/images/logos/pedri.jpg"; // Pedri
+import PedriLogo from "../assets/images/logos/pedri.jpg"; // Soccer Skillerz
 import BombsLogo from "../assets/images/logos/bombs.jpg"; // Mansaf
 
 const RankingsPage = () => {
-  const groupAOrder = ["VALVERDE FC", "MANSAF FC", "PEDRI FC"];
-  const groupBOrder = ["DEMBELE FC", "COLE WORLD FC", "DABEAST FC"];
+  const groupAOrder = ["SOCCER SKILLERZ", "SADDAM FC", "DABEAST FC"];
+  const groupBOrder = ["VALVERDE FC", "COLE WORLD FC", "MANSAF FC"];
 
   const emptyTeam = (name, logo = null) => ({
     name,
@@ -39,13 +39,14 @@ const RankingsPage = () => {
     points: w * 3 + d,
   });
 
+  // team(name, logo, GP, W, D, L, GF, GA)
   const standings = [
-    team("VALVERDE FC", AdnanLogo, 7, 0, 1, 6, 8, 26),
-    team("MANSAF FC", BombsLogo, 7, 3, 2, 2, 11, 5),
-    team("PEDRI FC", PedriLogo, 7, 2, 3, 2, 10, 9),
-    team("DEMBELE FC", SohaibLogo, 7, 5, 1, 1, 18, 7),
-    team("COLE WORLD FC", ColeLogo, 7, 1, 1, 5, 6, 15),
-    team("DABEAST FC", ZakLogo, 7, 5, 2, 0, 15, 6),
+    team("SOCCER SKILLERZ", PedriLogo, 0, 0, 0, 0, 0, 0),
+    team("SADDAM FC", SohaibLogo, 0, 0, 0, 0, 0, 0),
+    team("DABEAST FC", ZakLogo, 0, 0, 0, 0, 0, 0),
+    team("VALVERDE FC", AdnanLogo, 0, 0, 0, 0, 0, 0),
+    team("COLE WORLD FC", ColeLogo, 0, 0, 0, 0, 0, 0),
+    team("MANSAF FC", BombsLogo, 0, 0, 0, 0, 0, 0),
   ];
 
   const sortTeams = (teams) => {
@@ -53,8 +54,7 @@ const RankingsPage = () => {
       (a, b) =>
         b.points - a.points ||
         b.goalDifference - a.goalDifference ||
-        b.goalsFor - a.goalsFor ||
-        a.name.localeCompare(b.name)
+        b.goalsFor - a.goalsFor,
     );
   };
 
@@ -62,10 +62,10 @@ const RankingsPage = () => {
     const byName = new Map(standings.map((t) => [t.name, t]));
 
     const aTeams = groupAOrder.map(
-      (name) => byName.get(name) ?? emptyTeam(name)
+      (name) => byName.get(name) ?? emptyTeam(name),
     );
     const bTeams = groupBOrder.map(
-      (name) => byName.get(name) ?? emptyTeam(name)
+      (name) => byName.get(name) ?? emptyTeam(name),
     );
 
     return {
@@ -144,8 +144,8 @@ const RankingsPage = () => {
                   team.goalDifference > 0
                     ? "text-green-500"
                     : team.goalDifference < 0
-                    ? "text-red-500"
-                    : ""
+                      ? "text-red-500"
+                      : ""
                 }`}>
                 {team.goalDifference > 0 ? "+" : ""}
                 {team.goalDifference}

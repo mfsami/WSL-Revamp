@@ -4,11 +4,11 @@ import Footer from "../components/HomeComps/Footer";
 import "../styles/SchedulePage.css"; // Importing CSS file
 
 const SchedulePage = () => {
-  const [selectedYear, setSelectedYear] = useState("2025-2026");
+  const [selectedYear, setSelectedYear] = useState("2026-2027");
   const [selectedWeek, setSelectedWeek] = useState(1);
   const [selectedDay, setSelectedDay] = useState("Dec 22");
 
-  const years = ["2023-2024", "2024-2025", "2025-2026"];
+  const years = ["2023-2024", "2024-2025", "2025-2026", "2026-2027"];
 
   const weeksByYear = {
     "2024-2025": [
@@ -22,6 +22,12 @@ const SchedulePage = () => {
       { number: 1, days: ["Dec 22", "Dec 23", "Dec 25"] },
       { number: 2, days: ["Dec 29"] },
       { number: "Playoffs", days: ["Dec 30", "Jan 1"] }, // placeholders
+    ],
+
+    "2026-2027": [
+      { number: 1, days: ["Dec 22", "Dec 23", "Dec 26"] },
+      { number: 2, days: ["Dec 29"] },
+      { number: "Playoffs", days: ["Dec 30", "Jan 2"] },
     ],
   };
 
@@ -884,6 +890,404 @@ const SchedulePage = () => {
       date: "Jan 1",
       time: "10:30 PM",
     },
+
+    // =====================
+    // 2026-2027
+    // =====================
+
+    // DEC 22
+    {
+      id: "2026-2027-1-Dec 22-1",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 22",
+      homeTeam: "SOCCER SKILLERZ",
+      awayTeam: "SADDAM FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 22",
+      time: "8:30 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 22-2",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 22",
+      homeTeam: "COLE WORLD FC",
+      awayTeam: "DABEAST FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 22",
+      time: "8:50 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 22-3",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 22",
+      homeTeam: "SADDAM FC",
+      awayTeam: "MANSAF FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 22",
+      time: "9:10 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 22-4",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 22",
+      homeTeam: "VALVERDE FC",
+      awayTeam: "COLE WORLD FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 22",
+      time: "9:30 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 22-5",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 22",
+      homeTeam: "DABEAST FC",
+      awayTeam: "SOCCER SKILLERZ",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 22",
+      time: "9:50 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 22-6",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 22",
+      homeTeam: "MANSAF FC",
+      awayTeam: "VALVERDE FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 22",
+      time: "10:10 PM",
+    },
+
+    // DEC 23
+    {
+      id: "2026-2027-1-Dec 23-1",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 23",
+      homeTeam: "SADDAM FC",
+      awayTeam: "SOCCER SKILLERZ",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 23",
+      time: "8:30 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 23-2",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 23",
+      homeTeam: "VALVERDE FC",
+      awayTeam: "DABEAST FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 23",
+      time: "8:50 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 23-3",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 23",
+      homeTeam: "SOCCER SKILLERZ",
+      awayTeam: "MANSAF FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 23",
+      time: "9:10 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 23-4",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 23",
+      homeTeam: "COLE WORLD FC",
+      awayTeam: "VALVERDE FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 23",
+      time: "9:30 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 23-5",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 23",
+      homeTeam: "DABEAST FC",
+      awayTeam: "SADDAM FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 23",
+      time: "9:50 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 23-6",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 23",
+      homeTeam: "MANSAF FC",
+      awayTeam: "COLE WORLD FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 23",
+      time: "10:10 PM",
+    },
+
+    // DEC 26
+    {
+      id: "2026-2027-1-Dec 26-1",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 26",
+      homeTeam: "DABEAST FC",
+      awayTeam: "SOCCER SKILLERZ",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 26",
+      time: "8:30 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 26-2",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 26",
+      homeTeam: "VALVERDE FC",
+      awayTeam: "SADDAM FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 26",
+      time: "8:50 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 26-3",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 26",
+      homeTeam: "SOCCER SKILLERZ",
+      awayTeam: "COLE WORLD FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 26",
+      time: "9:10 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 26-4",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 26",
+      homeTeam: "MANSAF FC",
+      awayTeam: "VALVERDE FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 26",
+      time: "9:30 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 26-5",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 26",
+      homeTeam: "SADDAM FC",
+      awayTeam: "DABEAST FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 26",
+      time: "9:50 PM",
+    },
+    {
+      id: "2026-2027-1-Dec 26-6",
+      year: "2026-2027",
+      week: 1,
+      day: "Dec 26",
+      homeTeam: "COLE WORLD FC",
+      awayTeam: "MANSAF FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 26",
+      time: "10:10 PM",
+    },
+
+    // DEC 29
+    {
+      id: "2026-2027-2-Dec 29-1",
+      year: "2026-2027",
+      week: 2,
+      day: "Dec 29",
+      homeTeam: "SOCCER SKILLERZ",
+      awayTeam: "VALVERDE FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 29",
+      time: "8:30 PM",
+    },
+    {
+      id: "2026-2027-2-Dec 29-2",
+      year: "2026-2027",
+      week: 2,
+      day: "Dec 29",
+      homeTeam: "SADDAM FC",
+      awayTeam: "COLE WORLD FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 29",
+      time: "8:50 PM",
+    },
+    {
+      id: "2026-2027-2-Dec 29-3",
+      year: "2026-2027",
+      week: 2,
+      day: "Dec 29",
+      homeTeam: "DABEAST FC",
+      awayTeam: "MANSAF FC",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 29",
+      time: "9:10 PM",
+    },
+    {
+      id: "2026-2027-2-Dec 29-4",
+      year: "2026-2027",
+      week: 2,
+      day: "Dec 29",
+      homeTeam: "2ND GROUP A",
+      awayTeam: "3RD GROUP B",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 29",
+      time: "9:30 PM",
+      stage: "QUARTER FINALS - LEG 1",
+    },
+    {
+      id: "2026-2027-2-Dec 29-5",
+      year: "2026-2027",
+      week: 2,
+      day: "Dec 29",
+      homeTeam: "3RD GROUP A",
+      awayTeam: "2ND GROUP B",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 29",
+      time: "10:00 PM",
+      stage: "QUARTER FINALS - LEG 1",
+    },
+
+    // DEC 30
+    {
+      id: "2026-2027-Playoffs-Dec 30-1",
+      year: "2026-2027",
+      week: "Playoffs",
+      day: "Dec 30",
+      homeTeam: "2ND GROUP A",
+      awayTeam: "3RD GROUP B",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 30",
+      time: "8:00 PM",
+      stage: "QUARTER FINALS - LEG 2",
+    },
+    {
+      id: "2026-2027-Playoffs-Dec 30-2",
+      year: "2026-2027",
+      week: "Playoffs",
+      day: "Dec 30",
+      homeTeam: "3RD GROUP A",
+      awayTeam: "2ND GROUP B",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 30",
+      time: "8:30 PM",
+      stage: "QUARTER FINALS - LEG 2",
+    },
+    {
+      id: "2026-2027-Playoffs-Dec 30-3",
+      year: "2026-2027",
+      week: "Playoffs",
+      day: "Dec 30",
+      homeTeam: "1ST GROUP A",
+      awayTeam: "QF WINNER",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 30",
+      time: "9:00 PM",
+      stage: "SEMI FINALS - LEG 1",
+    },
+    {
+      id: "2026-2027-Playoffs-Dec 30-4",
+      year: "2026-2027",
+      week: "Playoffs",
+      day: "Dec 30",
+      homeTeam: "1ST GROUP B",
+      awayTeam: "QF WINNER",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Dec 30",
+      time: "9:30 PM",
+      stage: "SEMI FINALS - LEG 1",
+    },
+
+    // JAN 2
+    {
+      id: "2026-2027-Playoffs-Jan 2-1",
+      year: "2026-2027",
+      week: "Playoffs",
+      day: "Jan 2",
+      homeTeam: "1ST GROUP A",
+      awayTeam: "QF WINNER",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Jan 2",
+      time: "8:00 PM",
+      stage: "SEMI FINALS - LEG 2",
+    },
+    {
+      id: "2026-2027-Playoffs-Jan 2-2",
+      year: "2026-2027",
+      week: "Playoffs",
+      day: "Jan 2",
+      homeTeam: "1ST GROUP B",
+      awayTeam: "QF WINNER",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Jan 2",
+      time: "8:30 PM",
+      stage: "SEMI FINALS - LEG 2",
+    },
+    {
+      id: "2026-2027-Playoffs-Jan 2-3",
+      year: "2026-2027",
+      week: "Playoffs",
+      day: "Jan 2",
+      homeTeam: "SEMI 1 LOSER",
+      awayTeam: "SEMI 2 LOSER",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Jan 2",
+      time: "9:00 PM",
+      stage: "BRONZE MEDAL GAME",
+    },
+    {
+      id: "2026-2027-Playoffs-Jan 2-4",
+      year: "2026-2027",
+      week: "Playoffs",
+      day: "Jan 2",
+      homeTeam: "SEMI 1 WINNER",
+      awayTeam: "SEMI 2 WINNER",
+      homeScore: "-",
+      awayScore: "-",
+      date: "Jan 2",
+      time: "9:30 PM",
+      stage: "FINAL",
+    },
   ];
 
   const playoffDays = weeks.find((w) => w.number === "Playoffs")?.days || [];
@@ -893,31 +1297,55 @@ const SchedulePage = () => {
       match.year === selectedYear &&
       match.day === selectedDay &&
       ((typeof selectedWeek === "number" && match.week === selectedWeek) ||
-        (selectedWeek === "Playoffs" && playoffDays.includes(match.day)))
+        (selectedWeek === "Playoffs" && playoffDays.includes(match.day))),
   );
 
-  const renderPlayoffMatches = (matches) => {
-    return matches.map((match, index) => (
-      <React.Fragment key={match.id}>
-        {index === 2 && <h2 className="semifinals-header">SEMI FINALS</h2>}
-        {index === 4 && <h2 className="finals-header">FINALS</h2>}
-        <div className="match-card">
-          <div className="match-team">
-            <p className="team-name">{match.homeTeam}</p>
-            <p className="team-score">{match.homeScore}</p>
+  // 2026-2027 matches carry their own "stage" heading.
+  // Older playoff days still use the position-based headings.
+  const getHeading = (match, index, matches) => {
+    if (match.stage) {
+      if (match.stage === matches[index - 1]?.stage) return null;
+      const isFinal = /^(FINAL|BRONZE)/.test(match.stage);
+      return { text: match.stage, isFinal };
+    }
+    if (selectedWeek !== "Playoffs" || match.year === "2026-2027") return null;
+    if (index === 2) return { text: "SEMI FINALS", isFinal: false };
+    if (index === 4) return { text: "FINALS", isFinal: true };
+    return null;
+  };
+
+  const renderMatches = (matches) => {
+    return matches.map((match, index) => {
+      const heading = getHeading(match, index, matches);
+
+      return (
+        <React.Fragment key={match.id}>
+          {heading && (
+            <h2
+              className={
+                heading.isFinal ? "finals-header" : "semifinals-header"
+              }>
+              {heading.text}
+            </h2>
+          )}
+          <div className="match-card">
+            <div className="match-team">
+              <p className="team-name">{match.homeTeam}</p>
+              <p className="team-score">{match.homeScore}</p>
+            </div>
+            <div className="match-vs">VS</div>
+            <div className="match-team">
+              <p className="team-name">{match.awayTeam}</p>
+              <p className="team-score">{match.awayScore}</p>
+            </div>
+            <div className="match-info">
+              <p className="match-date">{match.date}</p>
+              <p className="match-time">{match.time}</p>
+            </div>
           </div>
-          <div className="match-vs">VS</div>
-          <div className="match-team">
-            <p className="team-name">{match.awayTeam}</p>
-            <p className="team-score">{match.awayScore}</p>
-          </div>
-          <div className="match-info">
-            <p className="match-date">{match.date}</p>
-            <p className="match-time">{match.time}</p>
-          </div>
-        </div>
-      </React.Fragment>
-    ));
+        </React.Fragment>
+      );
+    });
   };
 
   return (
@@ -983,27 +1411,7 @@ const SchedulePage = () => {
         </div>
         <div className="matches-container">
           {filteredMatches.length > 0 ? (
-            selectedWeek === "Playoffs" ? (
-              renderPlayoffMatches(filteredMatches)
-            ) : (
-              filteredMatches.map((match) => (
-                <div key={match.id} className="match-card">
-                  <div className="match-team">
-                    <p className="team-name">{match.homeTeam}</p>
-                    <p className="team-score">{match.homeScore}</p>
-                  </div>
-                  <div className="match-vs">VS</div>
-                  <div className="match-team">
-                    <p className="team-name">{match.awayTeam}</p>
-                    <p className="team-score">{match.awayScore}</p>
-                  </div>
-                  <div className="match-info">
-                    <p className="match-date">{match.date}</p>
-                    <p className="match-time">{match.time}</p>
-                  </div>
-                </div>
-              ))
-            )
+            renderMatches(filteredMatches)
           ) : (
             <div className="no-matches">
               Still working on this. Get outta here pal

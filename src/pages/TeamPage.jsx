@@ -1,93 +1,85 @@
 import React, { useState, useRef } from "react";
 import Navbar from "../components/HomeComps/Navbar";
 import Footer from "../components/HomeComps/Footer";
-import SohaibLogo from "../assets/images/logos/SOHAIB.jpg";
+import SohaibLogo from "../assets/images/logos/saddam.jpg";
 import ZakLogo from "../assets/images/logos/ZAKLOGO.png";
 import AdnanLogo from "../assets/images/logos/ADNAN.jpg";
 import ColeLogo from "../assets/images/logos/cole.jpg";
-import PedriLogo from "../assets/images/logos/pedri.jpg";
+import PedriLogo from "../assets/images/logos/skillerz.jpg";
 import BombsLogo from "../assets/images/logos/bombs.jpg";
 
 const TeamPage = () => {
   const teams = [
     {
-      name: "DEMBELE FC",
+      name: "SADDAM FC",
       logo: SohaibLogo,
       players: [
-        { name: "Sohaib Jomha", number: 1, position: "FWD" },
-        { name: "Mohammed Sheikh", number: 4, position: "FWD/DEF" },
-        { name: "Hamza Moussa", number: 10, position: "FWD/DEF" },
-        { name: "Ahmed Tarabain", number: 7, position: "GK" },
-        { name: "Mosaab Jomha", number: 11, position: "FWD/DEF" },
-        { name: "Ahmed Tarabin", number: 11, position: "FWD" },
-        { name: "Abdel-Halim Tarbine", number: 11, position: "FWD/DEF" },
+        { name: "Youssef Mesh" },
+        { name: "Hussam" },
+        { name: "Mosaab Jomha" },
+        { name: "Rehan Khadri" },
+        { name: "Sohaib Khadri" },
+        { name: "Salman Zafar" },
       ],
     },
     {
       name: "DABEAST FC",
       logo: ZakLogo,
       players: [
-        { name: "Zakariya Assaf", number: 1, position: "FWD/DEF" },
-        { name: "Rahal Rahal", number: 10, position: "FWD/DEF" },
-        // { name: "Omar Assaf", number: 4, position: "FWD/DEF" },
-        { name: "Husam Altaher", number: 11, position: "GK" },
-        { name: "Tariq Assaf", number: 7, position: "FWD/DEF" },
-        { name: "Obeydulah Sheikhdon", number: 11, position: "DEF" },
-        { name: "Motassim Assaf", number: 11, position: "FWD/DEF" },
-        { name: "Sohaib Khadri", number: 11, position: "DEF" },
+        { name: "Zakariya Assaf" },
+        { name: "Ahmed Assaf" },
+        { name: "Omar Assaf" },
+        { name: "Sary Haymour" },
+        { name: "Ahmed K Tarabain" },
+        { name: "Adam Zahwee" },
       ],
     },
     {
       name: "VALVERDE FC",
       logo: AdnanLogo,
       players: [
-        { name: "Adnan El-tawil", number: 1, position: "FWD/DEF" },
-        { name: "Abdullah Aderinto", number: 1, position: "FWD/DEF" },
-        { name: "Mohamed Elmestiri", number: 4, position: "FWD" },
-        { name: "Rehan Khadri", number: 10, position: "FWD" },
-        { name: "Sami El-sayed", number: 7, position: "FWD/DEF" },
-        { name: "Yazan Al-Maani", number: 11, position: "FWD/DEF" },
-        { name: "Taha El-sayed", number: 11, position: "FWD/DEF" },
+        { name: "Adnan El-tawil" },
+        { name: "Mohammad Sheikh" },
+        { name: "Hamza Moussa" },
+        { name: "Hadi El-tayan" },
+        { name: "Adnan Shaben" },
+        { name: "Ayman Arman" },
       ],
     },
     {
       name: "COLE WORLD FC",
       logo: ColeLogo,
       players: [
-        { name: "Rayyan Islam", number: 1, position: "FWD" },
-        { name: "Yousif Al-Mishhedani", number: 4, position: "FWD" },
-        { name: "Ahmed Mohamed", number: 10, position: "GK" },
-        { name: "Adnan Shaben", number: 7, position: "FWD/DEF" },
-
-        { name: "Adnan El-tayan", number: 11, position: "FWD" },
-        { name: "Adam Zahwee", number: 11, position: "FWD" },
-        { name: "Abdulhakeem Zahwee", number: 11, position: "FWD" },
+        { name: "Rayyan Islam" },
+        { name: "Adam Deeb" },
+        { name: "Mohamed Elmestiri" },
+        { name: "Khalid Shaheen" },
+        { name: "Adam Tanouti" },
+        { name: "Mohammed Handous" },
       ],
     },
     {
-      name: "PEDRI FC",
+      name: "SOCCER SKILLERZ",
       logo: PedriLogo,
       players: [
-        { name: "Huthayfah Jomha", number: 1, position: "FWD/DEF" },
-        { name: "Anes Mohamed", number: 4, position: "FWD/DEF" },
-        { name: "Mohamed Mouallem", number: 10, position: "GK" },
-        { name: "Adam Alkhalas", number: 7, position: "FWD/DEF" },
-        { name: "Shaheryar Ahsan", number: 11, position: "FWD/DEF" },
-        { name: "Salman Zafar", number: 11, position: "FWD" },
-        { name: "Omar Jomha", number: 11, position: "DEF" },
+        { name: "Tariq Assaf" },
+        { name: "Abdelrahman Ebeid" },
+        { name: "Jamal Assaf" },
+        { name: "Adnan El-Tayan" },
+        { name: "Tarek El-tayan" },
+        { name: "Abdulhakeem Zahwee" },
       ],
     },
     {
       name: "MANSAF FC",
       logo: BombsLogo,
       players: [
-        { name: "Aref El-tawil", number: 1, position: "FWD" },
-        { name: "Adam Deeb", number: 4, position: "FWD" },
-        { name: "Khalid Shaheen", number: 10, position: "FWD" },
-        { name: "Ayub Embaya", number: 7, position: "FWD" },
-        { name: "Muneer Nazir", number: 11, position: "GK" },
-        { name: "Ayman Alkhalas", number: 11, position: "FWD/DEF" },
-        { name: "Ayman Arman", number: 11, position: "DEF" },
+        { name: "Aref El-tawil" },
+        { name: "Mohamed Mouallem" },
+        { name: "Ayub Embaya" },
+        { name: "Zahruddin Mahfud" },
+        { name: "Salih Demirkol" },
+        { name: "Yazan Al Maani" },
       ],
     },
   ];
@@ -159,10 +151,9 @@ const TeamPage = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {selectedTeam.players.map((player) => (
               <div
-                key={`${player.name}-${player.number}`}
+                key={player.name}
                 className="bg-[#161616] rounded-lg p-4 hover:bg-[#222222] transition-colors">
                 <div className="text-white font-semibold">{player.name}</div>
-                {/* <div className="text-gray-400 text-sm">{player.position}</div> */}
               </div>
             ))}
           </div>

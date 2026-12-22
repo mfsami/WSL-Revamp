@@ -5,20 +5,20 @@ import "../styles/StatsPage.css";
 
 import { players20242025 } from "../data/stats/players_2024_2025";
 import { players20252026 } from "../data/stats/players_2025_2026";
-
+import { players20262027 } from "../data/stats/players_2026_2027";
 
 const StatsPage = () => {
   const [selectedStatType, setSelectedStatType] = useState("all");
   const [selectedTeam, setSelectedTeam] = useState("all");
-  const years = ["2024-2025", "2025-2026"];
-  const [selectedYear, setSelectedYear] = useState("2025-2026");
+  const years = ["2024-2025", "2025-2026", "2026-2027"];
+  const [selectedYear, setSelectedYear] = useState("2026-2027");
   const playersByYear = {
     "2024-2025": players20242025,
     "2025-2026": players20252026,
+    "2026-2027": players20262027,
   };
 
   const players = playersByYear[selectedYear] || [];
-
 
   const statTypes = [
     { id: "goals", label: "Top Scorers" },
@@ -58,35 +58,34 @@ const StatsPage = () => {
       <main className="stats-main">
         {/* Filter Row */}
         <div className="filters-row">
-        <label className="filter-label">Season:</label>
-        <select
-          value={selectedYear}
-          onChange={(e) => {
-            setSelectedYear(e.target.value);
-            setSelectedTeam("all"); // optional but nice: avoids "missing team" when switching seasons
-          }}
-          className="filter-select">
-          {years.map((year) => (
-            <option key={year} value={year}>
-              {year}
-            </option>
-          ))}
-        </select>
+          <label className="filter-label">Season:</label>
+          <select
+            value={selectedYear}
+            onChange={(e) => {
+              setSelectedYear(e.target.value);
+              setSelectedTeam("all"); // optional but nice: avoids "missing team" when switching seasons
+            }}
+            className="filter-select">
+            {years.map((year) => (
+              <option key={year} value={year}>
+                {year}
+              </option>
+            ))}
+          </select>
 
-        <label className="filter-label">Filter by Team:</label>
-        <select
-          value={selectedTeam}
-          onChange={(e) => setSelectedTeam(e.target.value)}
-          className="filter-select">
-          <option value="all">All Players</option>
-          {teams.map((team) => (
-            <option key={team} value={team}>
-              {team}
-            </option>
-          ))}
-        </select>
-      </div>
-
+          <label className="filter-label">Filter by Team:</label>
+          <select
+            value={selectedTeam}
+            onChange={(e) => setSelectedTeam(e.target.value)}
+            className="filter-select">
+            <option value="all">All Players</option>
+            {teams.map((team) => (
+              <option key={team} value={team}>
+                {team}
+              </option>
+            ))}
+          </select>
+        </div>
 
         {/* Stat Buttons */}
         <div className="stat-buttons">
