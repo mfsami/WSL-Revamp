@@ -2,11 +2,11 @@ import React, { useMemo } from "react";
 import Navbar from "../components/HomeComps/Navbar";
 import Footer from "../components/HomeComps/Footer";
 
-import SohaibLogo from "../assets/images/logos/SOHAIB.jpg"; // Saddam
+import SohaibLogo from "../assets/images/logos/saddam.jpg"; // Saddam
 import ZakLogo from "../assets/images/logos/ZAKLOGO.png"; // Dabeast
 import AdnanLogo from "../assets/images/logos/ADNAN.jpg"; // Valverde
 import ColeLogo from "../assets/images/logos/cole.jpg"; // Cole World
-import PedriLogo from "../assets/images/logos/pedri.jpg"; // Soccer Skillerz
+import PedriLogo from "../assets/images/logos/skillerz.jpg"; // Soccer Skillerz
 import BombsLogo from "../assets/images/logos/bombs.jpg"; // Mansaf
 
 const RankingsPage = () => {
@@ -41,12 +41,12 @@ const RankingsPage = () => {
 
   // team(name, logo, GP, W, D, L, GF, GA)
   const standings = [
-    team("SOCCER SKILLERZ", PedriLogo, 0, 0, 0, 0, 0, 0),
-    team("SADDAM FC", SohaibLogo, 0, 0, 0, 0, 0, 0),
-    team("DABEAST FC", ZakLogo, 0, 0, 0, 0, 0, 0),
-    team("VALVERDE FC", AdnanLogo, 0, 0, 0, 0, 0, 0),
-    team("COLE WORLD FC", ColeLogo, 0, 0, 0, 0, 0, 0),
-    team("MANSAF FC", BombsLogo, 0, 0, 0, 0, 0, 0),
+    team("SOCCER SKILLERZ", PedriLogo, 4, 0, 1, 3, 4, 10),
+    team("SADDAM FC", SohaibLogo, 4, 2, 1, 1, 8, 6),
+    team("DABEAST FC", ZakLogo, 4, 3, 0, 1, 10, 6),
+    team("VALVERDE FC", AdnanLogo, 3, 1, 0, 2, 6, 7),
+    team("COLE WORLD FC", ColeLogo, 4, 3, 0, 1, 8, 6),
+    team("MANSAF FC", BombsLogo, 3, 1, 0, 2, 3, 4),
   ];
 
   const sortTeams = (teams) => {
