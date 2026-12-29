@@ -41,12 +41,12 @@ const RankingsPage = () => {
 
   // team(name, logo, GP, W, D, L, GF, GA)
   const standings = [
-    team("SOCCER SKILLERZ", PedriLogo, 4, 0, 1, 3, 4, 10),
-    team("SADDAM FC", SohaibLogo, 4, 2, 1, 1, 8, 6),
-    team("DABEAST FC", ZakLogo, 4, 3, 0, 1, 10, 6),
-    team("VALVERDE FC", AdnanLogo, 3, 1, 0, 2, 6, 7),
-    team("COLE WORLD FC", ColeLogo, 4, 3, 0, 1, 8, 6),
-    team("MANSAF FC", BombsLogo, 3, 1, 0, 2, 3, 4),
+    team("SOCCER SKILLERZ", PedriLogo, 6, 0, 2, 4, 8, 15),
+    team("SADDAM FC", SohaibLogo, 6, 3, 1, 2, 14, 9),
+    team("DABEAST FC", ZakLogo, 6, 3, 1, 2, 11, 12),
+    team("VALVERDE FC", AdnanLogo, 5, 2, 0, 3, 10, 12),
+    team("COLE WORLD FC", ColeLogo, 6, 4, 1, 1, 12, 9),
+    team("MANSAF FC", BombsLogo, 5, 2, 1, 2, 7, 5),
   ];
 
   const sortTeams = (teams) => {
